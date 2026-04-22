@@ -1,0 +1,31 @@
+{
+  "flutter": {
+    "platforms": {
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "waste-management-rait",
+          "configurations": {
+            "ios": "1:734403653801:ios:f3ffdb1f4993fc2bd379b8",
+            "macos": "1:734403653801:ios:f3ffdb1f4993fc2bd379b8",
+            "web": "1:734403653801:web:6282774e0fdf69fdd379b8",
+            "windows": "1:734403653801:web:f34bb65df49915f8d379b8"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
