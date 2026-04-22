@@ -7,7 +7,3 @@ https://waste-management-rait.web.app
 - Flutter
 - Firebase (Firestore + Hosting)
 
-## 📦 Features
-- User submission system
-- Real-time database
-- Web deployment
